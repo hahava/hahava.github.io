@@ -4,6 +4,13 @@
 
 ### MAC ###
 .swp
+.DS_Store
+
+### IDE ###
+.idea/
+
+### Cache ###
+_cache/
 
 ### Jekyll ###
 _site/

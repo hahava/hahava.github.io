@@ -159,6 +159,7 @@ plugins:
   - jekyll-gist
   - jekyll-feed
   - jekyll-include-cache
+  - jekyll-linkpreview
 
 # mimic GitHub Pages with --safe
 whitelist:
@@ -167,7 +168,7 @@ whitelist:
   - jekyll-gist
   - jekyll-feed
   - jekyll-include-cache
-
+  - jekyll-linkpreview
 
 category_archive:
   type: liquid
@@ -209,3 +210,7 @@ defaults:
       share: false
       comments: true
       related: true
+
+after_footer_scripts:
+  - https://cdn.jsdelivr.net/npm/mermaid@9.4.3/dist/mermaid.js
+  - assets/js/mermaid.js
