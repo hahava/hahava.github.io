@@ -210,6 +210,9 @@ defaults:
       share: false
       comments: true
       related: true
+      toc: true
+      toc_label: "목차"
+      toc_sticky: true
 
 after_footer_scripts:
   - https://cdn.jsdelivr.net/npm/mermaid@9.4.3/dist/mermaid.js

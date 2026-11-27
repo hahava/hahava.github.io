@@ -1,9 +1,9 @@
 GIT
   remote: https://github.com/mmistakes/minimal-mistakes.git
-  revision: 0064dabea814bd3a2e203320a141c037fdcf67ea
-  tag: 4.27.3
+  revision: 81f00a619fafea2f2d457da8be4788edf06a90be
+  tag: 4.28.1
   specs:
-    minimal-mistakes-jekyll (4.27.3)
+    minimal-mistakes-jekyll (4.28.1)
       jekyll (>= 3.7, < 5.0)
       jekyll-feed (~> 0.1)
       jekyll-gist (~> 1.5)
