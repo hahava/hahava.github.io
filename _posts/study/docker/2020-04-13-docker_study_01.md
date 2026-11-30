@@ -1,11 +1,13 @@
 ---
 redirect_from:
   - /docker/docker_study_01
-title: "docker study 01"
+title: "docker study 01 (2020.04.13)"
 excerpt: "docker의 특징 및 장단점"
 
 categories:
   - study
+tags:
+  - docker
 ---
 
 

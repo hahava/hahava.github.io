@@ -1,5 +1,5 @@
 ---
-title: "2021.10.18-개발일지"
+title: "개발일지 (2021.10.18)"
 excerpt: "kotlin 에서 기본 생성자 사용하기"
 
 categories:

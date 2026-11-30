@@ -14,14 +14,13 @@ main:
   #   url: /sitemap/
 
 categories:
-  - title: "Categories"
-    children:
-      - title: "Dev Log"
-        url: /posts/#dev-log
-        category_key: "dev_log"
-      - title: "Study"
-        url: /posts/#study
-        category_key: "study"
+  - title: "Dev Log"
+    url: /posts/#dev-log
+    category_key: "dev_log"
+  - title: "Study"
+    url: /posts/#study
+    category_key: "study"
+    show_tags: true
 #      - title: "Retrospect"
 #        url: /posts/#retrospect
 #        category_key: "retrospect"

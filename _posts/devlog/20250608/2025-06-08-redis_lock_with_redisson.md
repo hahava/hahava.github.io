@@ -1,5 +1,5 @@
 ---
-title: "Redisson으로 Redis Lock 구현 시 주의할 점과 해결 방법"
+title: "Redisson으로 Redis Lock 구현 시 주의할 점과 해결 방법 (2025.06.08)"
 excerpt: "redis에서의 channel 과 stream"
 
 categories:

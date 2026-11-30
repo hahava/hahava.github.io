@@ -1,9 +1,11 @@
 ---
 redirect_from:
   - /http/http-status
-title: "03-http status code"
+title: "03-http status code (2021.07.05)"
 categories:
   - study
+tags:
+  - http
 ---
 
 Http 응답 메시지의 상태코드는 크게 다섯가지로 나뉩니다. 상태코드는 세자리 숫자로 100~599 번 까지 정해져 있으며 각각의 의미가 존재합니다. 자주 사용되는 코드 및 설명은 아래와 같습니다.

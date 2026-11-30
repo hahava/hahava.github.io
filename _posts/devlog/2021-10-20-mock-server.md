@@ -1,5 +1,5 @@
 ---
-title: "2021.10.20-개발일지"
+title: "개발일지 (2021.10.20)"
 excerpt: "mockserver로 외부 api 테스트하기"
 
 categories:

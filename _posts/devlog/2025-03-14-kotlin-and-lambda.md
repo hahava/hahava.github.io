@@ -1,5 +1,5 @@
 ---
-title: "2025.03.14-함수형 언어 kotlin 그런데 jvm을 곁들인..."
+title: "함수형 언어 kotlin 그런데 jvm을 곁들인... (2025.03.14)"
 excerpt: "코틀린에서 람다의 작동방식 및 최적화"
 
 categories:

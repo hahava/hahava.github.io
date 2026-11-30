@@ -7,6 +7,44 @@
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
-.nav__items li {
+.nav__list {
+  border-top: 1px solid $border-color;
+  padding-top: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.nav__items > li {
   padding: 0.3rem 0;
+
+  > a {
+    font-size: $type-size-5;
+  }
+}
+
+.nav__tags-toggle {
+  summary {
+    font-size: $type-size-5;
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+  }
+}
+
+.nav__tags {
+  margin-top: 0.25rem;
+  margin-left: 0.4rem;
+  padding-left: 0.6rem;
+  border-left: 2px solid $border-color;
+
+  li {
+    padding: 0.15rem 0;
+  }
+
+  a {
+    font-size: $type-size-5;
+    color: $muted-text-color;
+  }
 }

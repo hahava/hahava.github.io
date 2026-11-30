@@ -1,6 +1,5 @@
 ---
-title: "What is JMX"
-
+title: "What is JMX (2023.01.01)"
 categories:
  - dev_log
 ---

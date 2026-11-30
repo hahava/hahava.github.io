@@ -1,9 +1,11 @@
 ---
 redirect_from:
   - /spring/spring-webclient
-title: "webclient 정리"
+title: "webclient 정리 (2021.06.03)"
 categories:
   - study
+tags:
+  - spring
 ---
 
 ## WebClient

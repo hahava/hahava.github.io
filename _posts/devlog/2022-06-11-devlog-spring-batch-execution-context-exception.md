@@ -1,6 +1,5 @@
 ---
-title: "spring batch execution context 예외 처리하기"
-
+title: "spring batch execution context 예외 처리하기 (2022.06.11)"
 categories:
  - dev_log
 ---

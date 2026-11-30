@@ -1,5 +1,5 @@
 ---
-title: "2024.09.22-ratelimiter"
+title: "ratelimiter (2024.09.22)"
 excerpt: "redis를 이용한 분산환경에서의 ratelimiter 구현하기"
 
 categories:

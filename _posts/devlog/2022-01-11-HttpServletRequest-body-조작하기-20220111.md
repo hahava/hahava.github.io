@@ -1,5 +1,5 @@
 ---
-title: "2022.01.11-개발일지"
+title: "개발일지 (2022.01.11)"
 excerpt: "HttpServletRequest body 조작하기"
 
 categories:

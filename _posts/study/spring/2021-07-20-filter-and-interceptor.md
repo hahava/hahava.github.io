@@ -1,9 +1,11 @@
 ---
 redirect_from:
   - /spring/filter-and-interceptor
-title: "filter and interceptor"
+title: "filter and interceptor (2021.07.20)"
 categories:
   - study
+tags:
+  - spring
 ---
 
 filter와 interceptor는 둘 다 공통로직을 처리한다는 특징이 있습니다. 두 기술의 가장 큰 차이점으로는 관리 주체가 다르다는 점 입니다. 

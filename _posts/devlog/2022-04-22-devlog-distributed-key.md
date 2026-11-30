@@ -1,5 +1,5 @@
 ---
-title: "분산 시스템 환경에서 key획득 하기"
+title: "분산 시스템 환경에서 key획득 하기 (2022.04.22)"
 # excerpt: "System stream 객체를 close() 했을 때 발생하는 문제점"
 
 categories:

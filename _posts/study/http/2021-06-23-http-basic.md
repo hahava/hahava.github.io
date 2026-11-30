@@ -1,9 +1,11 @@
 ---
 redirect_from:
   - /http/http-basic
-title: "01-http 기본"
+title: "01-http 기본 (2021.06.23)"
 categories:
   - study
+tags:
+  - http
 ---
 
 Http는 `Hypertext transfer protocol`의 약자로 네트워크상의 프로토콜입니다.

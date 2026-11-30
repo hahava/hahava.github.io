@@ -1,5 +1,5 @@
 ---
-title: "2021.04.30-개발일지"
+title: "개발일지 (2021.04.30)"
 excerpt: "js별 date 처리"
 
 categories:

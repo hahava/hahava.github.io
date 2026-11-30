@@ -1,9 +1,11 @@
 ---
 redirect_from:
   - /spring/spring-and-servlet
-title: "Servlet and Spring"
+title: "Servlet and Spring (2021.07.10)"
 categories:
   - study
+tags:
+  - spring
 ---
 
 ### Servlet 과 Spring

@@ -1,9 +1,11 @@
 ---
 redirect_from:
   - /spring/spring-file-upload
-title: "Spring file upload"
+title: "Spring file upload (2021.08.26)"
 categories:
   - study
+tags:
+  - spring
 ---
 
 http 통신으로 이미지등의 파일을 전송할때는 일반적으로 `multipart-form/data` 를 통해 전달합니다.
