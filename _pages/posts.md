@@ -68,7 +68,7 @@ sidebar:
 
 <script>
 function filterCategory() {
-  var hash = window.location.hash.replace('#', '');
+  var hash = window.location.hash.replace('#', '').replace(/_/g, '-');
   var categories = document.querySelectorAll('.category-section');
   var categoryNames = [];
   categories.forEach(function(s) { categoryNames.push(s.dataset.category); });
