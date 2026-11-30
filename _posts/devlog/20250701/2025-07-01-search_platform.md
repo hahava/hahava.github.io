@@ -1,5 +1,6 @@
 ---
 title: "검색 플랫폼 개발 경험기 (2025.07.01)"
+published: false
 categories:
  - dev_log
 
