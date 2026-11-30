@@ -215,5 +215,5 @@ defaults:
       toc_sticky: true
 
 after_footer_scripts:
-  - https://cdn.jsdelivr.net/npm/mermaid@9.4.3/dist/mermaid.js
+  - https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js
   - assets/js/mermaid.js

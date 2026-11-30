@@ -1,22 +1,4 @@
-$(document).ready(function () {
-    var mmSkin = "air"
-    var mjsTheme = {
-        "air": "default",
-        "aqua": "default",
-        "contrast": "default",
-        "dark": "dark",
-        "default": "default",
-        "dirt": "default",
-        "mint": "mint",
-        "neon": "dark",
-        "plum": "dark",
-        "sunrise": "default"
-    }[mmSkin]
-    mermaid.initialize({
-        startOnLoad: false,
-        theme: mjsTheme
-    })
-    mermaid.init({
-        theme: mjsTheme
-    }, '.language-mermaid');
+document.addEventListener("DOMContentLoaded", function () {
+    mermaid.initialize({ startOnLoad: false, theme: "default" });
+    mermaid.run({ querySelector: ".language-mermaid" });
 });
