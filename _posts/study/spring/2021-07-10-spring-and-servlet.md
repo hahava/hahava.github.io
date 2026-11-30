@@ -1,7 +1,9 @@
 ---
+redirect_from:
+  - /spring/spring-and-servlet
 title: "Servlet and Spring"
 categories:
- - spring
+  - study
 ---
 
 ### Servlet 과 Spring

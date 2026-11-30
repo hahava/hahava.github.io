@@ -1,7 +1,9 @@
 ---
+redirect_from:
+  - /spring/spring_validator
 title: "Spring validator"
 categories:
- - spring
+  - study
 
 ---
 

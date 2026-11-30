@@ -1,7 +1,9 @@
 ---
+redirect_from:
+  - /database/mysql-duplicated-insert-strategy
 title: "mysql 중복키 삽입 처리"
 categories:
- - database
+  - study
 ---
 
 서비스의 경우에 따라 데이터의 중복여부를 확인후 삽입해야 하는 경우가 있습니다. 애플리케이션의 비즈니스 로직에서 조회 후 처리할 수 있지만, 배치등의 처리를 할 때에는 데이터를 조회하거나 drop하는 것이 부담 될 수 있습니다. 이러한 상황에서 중복키가 존재하는 데이터의 삽입을 처리하는 방법을 정리합니다.

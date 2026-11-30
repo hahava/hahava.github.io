@@ -1,11 +1,11 @@
 ---
+redirect_from:
+  - /docker/docker_study_02
 title: "docker study 02"
 excerpt: "container로 애플리케이션 실행하기"
 
 categories:
- - docker
-tags:
- - docker
+  - study
 
 ---
 

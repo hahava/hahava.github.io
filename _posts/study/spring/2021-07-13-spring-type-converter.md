@@ -1,7 +1,9 @@
 ---
+redirect_from:
+  - /spring/spring-type-converter
 title: "Spring converter"
 categories:
- - spring
+  - study
 ---
 
 spring 에서 개발시 controller에 맵핑된 query 또는 url-path 가 자료형에 구애받지 않는 것으로 보입니다.

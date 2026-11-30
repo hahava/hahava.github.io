@@ -5,8 +5,6 @@ excerpt: "코틀린에서 람다의 작동방식 및 최적화"
 categories:
  - dev_log
 
-tags:
- - dev_log
 ---
 
 ```kotlin

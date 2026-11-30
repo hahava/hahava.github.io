@@ -1,7 +1,9 @@
 ---
+redirect_from:
+  - /spring/spring-exception
 title: "Spring exception"
 categories:
- - spring
+  - study
 ---
 
 spring 애플리케이션을 실행 후 예외 발생 시 경우에 따른 플로우 및 처리 방법을 정리합니다.

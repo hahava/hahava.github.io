@@ -1,11 +1,11 @@
 ---
+redirect_from:
+  - /docker/docker_study_01
 title: "docker study 01"
 excerpt: "docker의 특징 및 장단점"
 
 categories:
- - docker
-tags:
- - docker
+  - study
 ---
 
 

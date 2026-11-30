@@ -5,9 +5,6 @@ excerpt: "redis에서의 channel 과 stream"
 categories:
  - dev_log
 
-tags:
- - dev_log
- - redis
 ---
 
 

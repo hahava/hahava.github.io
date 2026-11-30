@@ -160,6 +160,7 @@ plugins:
   - jekyll-feed
   - jekyll-include-cache
   - jekyll-linkpreview
+  - jekyll-redirect-from
 
 # mimic GitHub Pages with --safe
 whitelist:
@@ -169,6 +170,7 @@ whitelist:
   - jekyll-feed
   - jekyll-include-cache
   - jekyll-linkpreview
+  - jekyll-redirect-from
 
 category_archive:
   type: liquid
@@ -213,6 +215,8 @@ defaults:
       toc: true
       toc_label: "목차"
       toc_sticky: true
+      sidebar:
+        nav: "categories"
 
 after_footer_scripts:
   - https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js

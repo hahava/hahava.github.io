@@ -1,7 +1,9 @@
 ---
+redirect_from:
+  - /spring/spring-webclient
 title: "webclient 정리"
 categories:
- - spring
+  - study
 ---
 
 ## WebClient

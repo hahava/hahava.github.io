@@ -3,6 +3,8 @@ title: "posts"
 permalink: /posts
 layout: single
 author_profile: true
+sidebar:
+  nav: "categories"
 ---
 <div class="tags-expo">
   <div class="tags-expo-section">
