@@ -4,7 +4,7 @@ title                    : "Dev log"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "hahava"
-description              : "I'm a developer!"
+description              : "구현하는 사람이 아닌, 문제를 해결하는 사람의 개발 기록"
 url                      : "https://hahava.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "hahava/hahava.github.io"
@@ -68,7 +68,7 @@ analytics:
 author:
   name             : "hahava"
   avatar           : "https://avatars0.githubusercontent.com/u/20253262?s=460&u=ccef0be48a2ff112409eac0611702e16d21cf1ff&v=4"
-  bio              : "I am a developer"
+  bio              : "구현하는 사람이 아닌, 문제를 해결하는 사람"
   location         : "Bundang, korea"
   email            : "hahava5696@gmail.com"
   links:
