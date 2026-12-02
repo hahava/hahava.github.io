@@ -1,0 +1,59 @@
+<mxfile>
+  <diagram name="Parser and Translator" id="1">
+    <mxGraphModel dx="780" dy="360" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="760" pageHeight="330">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Layers -->
+        <mxCell id="L1" value="Interface" style="rounded=1;arcSize=4;dashed=1;fillColor=#f7f7f7;strokeColor=#999999;fontSize=15;fontStyle=1;fontColor=#555555;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="180" height="320" as="geometry"/>
+        </mxCell>
+        <mxCell id="L2" value="Domain" style="rounded=1;arcSize=6;dashed=1;fillColor=#fffaeb;strokeColor=#d6b656;fontSize=15;fontStyle=1;fontColor=#555555;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="210" y="20" width="310" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="L3" value="Application" style="rounded=1;arcSize=5;dashed=1;fillColor=#f5faf3;strokeColor=#82b366;fontSize=15;fontStyle=1;fontColor=#555555;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="210" y="160" width="310" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="L4" value="Infra" style="rounded=1;arcSize=4;dashed=1;fillColor=#fdf5f5;strokeColor=#b85450;fontSize=15;fontStyle=1;fontColor=#555555;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="530" y="20" width="230" height="320" as="geometry"/>
+        </mxCell>
+
+        <!-- Nodes -->
+        <mxCell id="parser" value="Parser&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;HTTP → DTO&lt;/font&gt;" style="html=1;rounded=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#666666;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="230" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="expr" value="SearchExpression" style="rounded=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="65" width="170" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="service" value="Service" style="rounded=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="230" y="235" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="translator" value="Translator&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;«interface»&lt;/font&gt;" style="html=1;rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="360" y="230" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="es" value="ElasticsearchTranslator" style="rounded=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="575" y="235" width="180" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="e1" value="DTO" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeWidth=2;fontSize=14;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="parser" target="service">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="create" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeWidth=2;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.8;exitY=0;entryX=0.518;entryY=1;" edge="1" parent="1" source="service" target="expr">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="30" y="0" as="offset"/></mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeWidth=2;" edge="1" parent="1" source="service" target="translator">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="implements" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;endSize=10;strokeWidth=2;dashed=1;fontSize=14;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="es" target="translator">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="uses" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;strokeWidth=2;dashed=1;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;entryX=1;entryY=0.5;" edge="1" parent="1" source="es" target="expr">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
