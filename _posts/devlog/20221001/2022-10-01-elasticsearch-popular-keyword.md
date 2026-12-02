@@ -122,7 +122,7 @@ GET /search_log/_search
 
 Elasticsearch는 index를 [shard](https://www.elastic.co/kr/blog/every-shard-deserves-a-home)로 관리합니다. 그리고 모든 데이터는 shard별로 분배되어 저장됩니다.
 
-<img src="{{site.baseurl}}/assets/img/elasticsearch_shard.png">
+<img src="{{site.baseurl}}/assets/img/20221001/elasticsearch_shard.png">
 
 terms 쿼리는 shard별 상위 키워드를 가져오며 경우에 따라 부정확한 정보를 가져올 수 있습니다. 
 

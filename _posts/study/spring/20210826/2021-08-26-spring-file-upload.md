@@ -15,7 +15,7 @@ http 통신으로 이미지등의 파일을 전송할때는 일반적으로 `mul
 multipart/form-data 란 http 스펙중 하나이며, 데이터를 `part` 단위로 구분하여 메시지 또는 파일을 전송합니다. 
 
 <figure>
-  <img src="{{site.baseurl}}/assets/img/multipart.png" />
+  <img src="{{site.baseurl}}/assets/img/20210826/multipart.png" />
 </figure>  
 
 html form 태그에서 사용시엔  속성을`enctype='multipart/form-data'` 로 설정해야 합니다.

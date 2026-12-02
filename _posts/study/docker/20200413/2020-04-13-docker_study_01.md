@@ -37,8 +37,8 @@ Docker란 컨테이너형 가상화 기술을 구현하기 위한 상주 애플�
 도커는 `컨테이너형 가상화 기술`을 사용합니다. 가상화 기술은 도커 이전에도 존재했던 개념입니다. 가상머신등에서 이미 사용하고 있습니다. 그러나 가상머신과의 차이점은 불필요한 운영체제를 가상화 하지 않는다는 점 입니다.
 
 <figure class="half">
- <img src="{{site.baseurl}}/assets/img/container_image.png">
- <img src="{{site.baseurl}}/assets/img/docker_image.png">
+ <img src="{{site.baseurl}}/assets/img/20200413/container_image.png">
+ <img src="{{site.baseurl}}/assets/img/20200413/docker_image.png">
 </figure>
 
 

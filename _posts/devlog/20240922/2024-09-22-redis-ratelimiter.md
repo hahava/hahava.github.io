@@ -32,7 +32,7 @@ http의 경우 429 상태코드등을 통해([429 too many request](https://deve
 
 ratelimiter는 사용방식 및 요구조건에 따라 다양한 방식으로 구현할 수 있습니다만 크게 3가지 방식으로 구성을 합니다.
 
-<img src="{{site.baseurl}}/assets/img/ratelimiter-architecture.png">
+<img src="{{site.baseurl}}/assets/img/20240922/ratelimiter-architecture.png">
 
 
 **client 에서 요청 제한:**<br>

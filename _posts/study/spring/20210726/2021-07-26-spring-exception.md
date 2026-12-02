@@ -35,7 +35,7 @@ servlet에서 예외가 발생하면 web container는 `web.xml`에서 에러 관
 
 spring 이 들어간다 하여도 기본적인 수행 방식에는 변함이 없습니다. WAS에서 spring 을 호출하는 방식이기에 `request/response` 을 처리하는 모든 과정에 동일하게 적용됩니다.
 
-<img src="{{site.baseurl}}/assets/img/servlet-exception-flow.png">
+<img src="{{site.baseurl}}/assets/img/20210726/servlet-exception-flow.png">
 
 중요한 점은 예외가 발생했을 때 `try-catch`등으로 처리를 안할시 WAS까지 전파되었다가 다시 error 관련 코드를 호출한다는 점입니다. 해당 코드는 spring boot 기준 기본적으로 `/error`로 맵핑 되어 있으며 `BasicErrorController`에 정의되어 있습니다. 만약, 사용자가 커스텀하게 수정하려면 `properties`를 수정하거나 `WebServerFactoryCustomizer`를 구현합니다.
 

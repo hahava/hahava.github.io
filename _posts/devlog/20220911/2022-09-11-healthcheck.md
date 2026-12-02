@@ -115,7 +115,7 @@ exposure에 설정된 endpoint가 노출됨을 확인할 수 있습니다.
 
 spring과의 통합은 단순히 bean형태로 제공한다는 의미를 넘어서 application을 구성 또는 관련한 다양한 내용들에 대한 구현체를 제공한다는데 의미가 있습니다. `HealthContributor`인터페이스를 보면 내부적으로 아래와 같이 다양한 구현체가 미리 제공됨을 확인할 수 있습니다.
 
-<img src="{{site.baseurl}}/assets/img/spring-actuactor-implementation.png">
+<img src="{{site.baseurl}}/assets/img/20220911/spring-actuactor-implementation.png">
 
 spring boot starter를 이용하면 자동으로 health indicator를 구현하게 되고 application 전반에 걸쳐 health check를 진행할 수 있습니다. 아래는 spring-boot-starter-data-jpa를 적용한 후 모습입니다.
 
@@ -232,4 +232,4 @@ ${path}/prometheus.yml:/etc/prometheus/prometheus.yml \
 이때 주의할 점은 `prometheus.yml`의 경우 경로를 절대값으로 설정해야 합니다. 
 prometheus실행 후 http://localhost:9090 으로 접근하여 actuactor가 수집한느 다양한 값을 시각화하여 볼 수 있습니다. 아래는 application의 메모리 점유율을 표현하는 예시입니다.
 
-<img src="{{site.baseurl}}/assets/img/prometheus.png">
+<img src="{{site.baseurl}}/assets/img/20220911/prometheus.png">

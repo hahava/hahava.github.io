@@ -12,12 +12,12 @@ tags:
 
 Spring 에서 http request의 흐름은 아래와 같은 형태로 진행됩니다. Container에서 http request가 들어오면 각각의 단계 별로 메서드를 호출합니다. 
 
-<img src="{{site.baseurl}}/assets/img/http-request-flow.png">
+<img src="{{site.baseurl}}/assets/img/20210710/http-request-flow.png">
 
 ### Servlet container
 Servlet container 는 Servlet 을 실행 및 관리하는 주체 입니다. 스펙이 정해져있으며 tomcat, jeus 등이 있습니다.
 
-<img src="{{site.baseurl}}/assets/img/servlet-thread.png">
+<img src="{{site.baseurl}}/assets/img/20210710/servlet-thread.png">
 
 servlet 객체는 싱글톤으로 관리됩니다. 모든 요청은 동일한 객체 인스턴스에 접근하며, 요청당 쓰레드로 처리하게 됩니다.
 

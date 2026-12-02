@@ -7,7 +7,7 @@ categories:
 ## 개요
 JMX는 java management extension의 약자입니다. jdk 1.5 부터 제공된 기본 api입니다. application의 상태, 네트워크, 연결된 장치(printer등의) 를 모니터링 할 수 있고 application의 상태를 동적으로 변경할 수도 있습니다.
 
-<img src="{{site.baseurl}}/assets/img/jconsole_intro.png">
+<img src="{{site.baseurl}}/assets/img/20230101/jconsole_intro.png">
 
 ## Architecture
 JMX는 3가지 layer로 구성되어 있습니다.  
@@ -79,7 +79,7 @@ public static void main(String[] args) {
 
 
 jconsole에서 등록된 mbean을 확인할 수 있습니다.
-<img src="{{site.baseurl}}/assets/img/jconsole_mbean.png">
+<img src="{{site.baseurl}}/assets/img/20230101/jconsole_mbean.png">
 setter가 있는 경우 위와 같이 값을 변경할 수 있습니다. 
 
 ### client
@@ -252,4 +252,4 @@ public class JMXConfiguration {
 
 해당 객체를 `@Bean` 으로 선언후 jconsole을 이용하여 확인해봅니다.
 
-<img src="{{site.baseurl}}/assets/img/jconsole_mbean2.png">
+<img src="{{site.baseurl}}/assets/img/20230101/jconsole_mbean2.png">

@@ -52,7 +52,7 @@ Try.ofSupplier를 이용한 예외처리 코드 입니다. ofSupplier 내부 로
 
 해당 코드는 별 문제가 없어보이자만 바이트코드로 컴파일 후 java로 디컴파일을 하게 되면 recover의 내부 동작에서 문제를 확인 할 수 있습니다.
 
-<img src="{{site.baseurl}}/assets/img/kotlin-lambda-bytecode.png">
+<img src="{{site.baseurl}}/assets/img/20250314/kotlin-lambda-bytecode.png">
 
 
 메서드를 실행할때마다 `Function` 객체를 지속적으로 생성하고 있는데, 해당 코드는 단순히 로그 처리 후 동일한 객체를 반환기때문에 굳이 `Function` 객체를 지속적으로 생성할 필요는 없습니다. 
@@ -60,7 +60,7 @@ Try.ofSupplier를 이용한 예외처리 코드 입니다. ofSupplier 내부 로
 간단한 기능이라 실제 운영환경에서도 별 문제가 없지만 메모리 레퍼런스가 참조되거나 사이즈가 큰 객체를 관리한다면 성능에 악영향을 미칠 수 있습니다.
 
 ## Java에서 익명 클래스와 람다표현식
-<img src="{{site.baseurl}}/assets/img/interview.png">
+<img src="{{site.baseurl}}/assets/img/20250314/interview.png">
 
 ### 2019년 신입 면접 당시 단골 질문 소재
 
@@ -84,7 +84,7 @@ jdk 1.8의 특징에 대한 설명이 신입 면접 단골 질문이었던걸로
 단순한 가독성외에도 내부 구현방식에 따른 성능향상이 존재하는데 이 역시 컴파일러를 통해 바이트코드를 분석해보면 차이를 확인할 수 있습니다.
 
 ### 컴파일러를 통한 바이트 코드 분석
-<img src="{{site.baseurl}}/assets/img/abstract-class-with-bytecode.png">
+<img src="{{site.baseurl}}/assets/img/20250314/abstract-class-with-bytecode.png">
 
 바이트 코드 분석시 동일한 기능을 하는 두 코드의 차이점을 발견할 수 있습니다.
 
@@ -111,7 +111,7 @@ oldRunnable.run();
     - 매번 새로운 익명 클래스를 생성하면 `지속적인 클래스 로딩이 발생할 수 있음`.
 - 멀티 쓰레드 환경에서의 동시성 문제를 해결하기 위해 `final 변수만 가능한다.`
 
-<img src="{{site.baseurl}}/assets/img/abstract-class-final.png">
+<img src="{{site.baseurl}}/assets/img/20250314/abstract-class-final.png">
 
 > **`Effectively Final` 이란?**
 >
@@ -158,13 +158,13 @@ oldRunnable.run();
 
 **Kotlin은 Java의 다양한 버전을 호환**
 
-<img src="{{site.baseurl}}/assets/img/kotlin-java-legacy.png">
+<img src="{{site.baseurl}}/assets/img/20250314/kotlin-java-legacy.png">
 
 하위 호환성의 흔적이 남아있는 모습으로 object 를 이용할 경우 내부적으로는 익명클래스를 사용해서 구현됩니다.
 
 **kotlin만의 고유한 특징**
 
-<img src="{{site.baseurl}}/assets/img/kotlin-var-val.png">
+<img src="{{site.baseurl}}/assets/img/20250314/kotlin-var-val.png">
 
 kotlin에선 `var`와 `val`의 차이만 있을뿐 `effectivly fianl`의 개념은 따로 존재하지 않는다. 람다 캡쳐링시 단순 참조가 아니라 수정이 가능하며 이것은 클로저를 완전하게 지원한다고 볼 수 있습니다.
 
@@ -190,13 +190,13 @@ lambdaRunnable.run()
 
 ### 람다 캡쳐링을 가능한 하지 않는다.
 
-<img src="{{site.baseurl}}/assets/img/kimjongmin.gif">
+<img src="{{site.baseurl}}/assets/img/20250314/kimjongmin.gif">
 
 가능한 사용하지 않는게 좋겠지만 로직상에서 반드시 사용해야 할 경우… 
 
 1. var대신 val 키워드를 사용
     
-    <img src="{{site.baseurl}}/assets/img/val-instead-var.png">
+    <img src="{{site.baseurl}}/assets/img/20250314/val-instead-var.png">
     
     val 키워드를 사용하여 컴파일러에게 일종의 힌트를 제공합니다. 
     컴파일러는 Ref 객체를 사용하지 않도록 최적화 되어 있는 모습을 확인할 수 있습니다.
@@ -204,7 +204,7 @@ lambdaRunnable.run()
 
 1. 변수를 파라미터로 전달
     
-    <img src="{{site.baseurl}}/assets/img/variable-with-parameter.png">
+    <img src="{{site.baseurl}}/assets/img/20250314/variable-with-parameter.png">
     
     전달하는 객체를 파라미터로 처리하여 heap이 아닌 stack으로 유도합니다. 
     객체를 참조하거나 복사할 필요가 없기 때문에 invokeDynamic 으로 처리하서면 객체를 복사하지도 않습니다.
@@ -212,13 +212,13 @@ lambdaRunnable.run()
 
 ### 일급 객체 함수를 사용할것
 
-<img src="{{site.baseurl}}/assets/img/first-object.png">
+<img src="{{site.baseurl}}/assets/img/20250314/first-object.png">
 
 일급 객체를 이용하여 invokedynamic을 유도한 모습, java 코드로 변환시 singletone으로 관리됨니다.
 
 ### inline을 통해 컴파일러 최적화를 유도
 
-<img src="{{site.baseurl}}/assets/img/inline.png">
+<img src="{{site.baseurl}}/assets/img/20250314/inline.png">
 
 `inline` 키워드를 이용한 최적화를 진행합니다. inline 키워드는 컴파일 단계에서 불필요한 객체 생성을 방지하고 가능하다면 코드를 직접 첨부하는식으로 작동합니다.
 
@@ -226,7 +226,7 @@ lambdaRunnable.run()
 
 ### 최신 버전의 컴파일러 사용하기
 
-<img src="{{site.baseurl}}/assets/img/versionup.png">
+<img src="{{site.baseurl}}/assets/img/20250314/versionup.png">
 
 kotlin jvm이 2.0.0 버전 이후부턴 invokeDynamic을 [기본전략](https://kotlinlang.org/docs/whatsnew20.html#generation-of-lambda-functions-using-invokedynamic)으로하여 최적화가 진행됩니다. kotlin compiler 를 2.0.0 이상 버전으로 버전업 후 컴파일한 결과를 분석해보면 특별한 처리가 없어도 최적화가 되어 있는 모습을 확인할 수 있습니다.
 

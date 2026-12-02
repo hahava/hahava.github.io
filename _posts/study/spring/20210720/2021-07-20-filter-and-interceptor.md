@@ -10,7 +10,7 @@ tags:
 
 filter와 interceptor는 둘 다 공통로직을 처리한다는 특징이 있습니다. 두 기술의 가장 큰 차이점으로는 관리 주체가 다르다는 점 입니다. 
 
-<img src="{{site.baseurl}}/assets/img/http-request-flow.png">
+<img src="{{site.baseurl}}/assets/img/20210710/http-request-flow.png">
 
 filter는 servlet에서 제공하는 고유 기능이며 web application에 등록, servlet 은  spring에서 제공하는 기능이며 spring context에 등록됩니다. 따라서 interceptor는 spring의 모든 기능을 사용할 수 있지만 filter는 불가능 합니다. 
 
@@ -80,7 +80,7 @@ interceptor는 3개의 메서드를 제공합니다.
 
 filter와 비슷하게 preHandler 에서 `true/false` 여부로 다음 interceptor 또는 controller에 request를 넘길 것인지 결정 할 수 있습니다.
 
-<img src="{{site.baseurl}}/assets/img/interceptor.png">
+<img src="{{site.baseurl}}/assets/img/20210720/interceptor.png">
 
 작성된 interceptor는 WebMvcConfigurer 의  `addInterceptors` 오버라이드 하여 등록합니다.
 ```java
