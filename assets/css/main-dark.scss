@@ -1,0 +1,15 @@
+---
+# Dark variant, loaded only when the OS prefers dark (see _includes/head.html)
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/dark";
+$github-color: $text-color; // brand color is near-black, invisible on dark
+@import "minimal-mistakes";
+
+$link-card-text: $text-color;
+$link-card-muted: rgba($text-color, 0.65);
+$link-card-border: rgba($text-color, 0.16);
+$link-card-hover: rgba($text-color, 0.05);
+@import "custom";
