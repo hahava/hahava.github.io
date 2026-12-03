@@ -15,6 +15,12 @@
 #main {
   animation: fadeIn 0.3s ease-out;
 }
+
+// Korean: wrap at spaces instead of between syllables; still break overlong strings like URLs
+html:lang(ko) {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
 .nav__list {
   border-top: 1px solid $border-color;
   padding-top: 0.5rem;
