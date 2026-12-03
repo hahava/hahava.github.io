@@ -1,0 +1,9 @@
+{%- comment -%}
+  Link preview card (bookmark style). Usage:
+  {% include link-card.html url="https://..." title="제목" description="설명" image="썸네일 URL" %}
+  description and image are optional.
+{%- endcomment -%}
+{%- assign link_card_parts = include.url | split: '/' -%}
+{%- assign link_card_host = link_card_parts[2] -%}
+{%- assign link_card_display = include.url | remove_first: 'https://' | remove_first: 'http://' -%}
+<div class="link-card"><a href="{{ include.url }}" target="_blank" rel="noopener noreferrer"><span class="link-card__body"><span class="link-card__title">{{ include.title | default: link_card_host | escape }}</span>{% if include.description %}<span class="link-card__desc">{{ include.description | escape }}</span>{% endif %}<span class="link-card__url"><img class="link-card__favicon" src="https://www.google.com/s2/favicons?domain={{ link_card_host }}&amp;sz=32" alt="" width="16" height="16" loading="lazy" onerror="this.remove()"><span>{{ link_card_display | escape }}</span></span></span>{% if include.image %}<span class="link-card__thumb"><img src="{{ include.image }}" alt="" loading="lazy"></span>{% endif %}</a></div>
