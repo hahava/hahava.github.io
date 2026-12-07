@@ -5,12 +5,14 @@
 <!-- Font Awesome (local) -->
 <link rel="stylesheet" href="/assets/css/fontawesome.min.css">
 
-<!-- Google Tag Manager -->
+<!-- Google Tag Manager: only on the deployed site, not local `jekyll serve` -->
+{% if jekyll.environment == 'production' %}
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJ8SJ94Q"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+{% endif %}
 
 <!-- end custom head snippets -->
